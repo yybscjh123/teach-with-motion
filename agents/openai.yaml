@@ -1,0 +1,4 @@
+interface:
+  display_name: "生信课的互动导演"
+  short_description: "从课堂材料里找故事，和老师一起编排原创镜头、逐句讲稿与可操作的生信微课"
+  default_prompt: "用 $teach-with-motion 和我一起备一堂生信微课，我先说命题，再发材料。"
