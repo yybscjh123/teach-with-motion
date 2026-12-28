@@ -1,0 +1,31 @@
+name: 问题反馈
+description: 报告分镜、按键控制或计时的问题。可用中文或英文。
+body:
+  - type: markdown
+    attributes:
+      value: "这里是公开讨论区。用虚构数字或自绘示意图演示。请勿上传课堂录音、学生信息、未发表数据或未获授权的课件。"
+  - type: input
+    id: environment
+    attributes:
+      label: 环境与版本
+      description: 请注明版本或提交号，以及使用的工具。
+  - type: textarea
+    id: steps
+    attributes:
+      label: 怎样复现
+      description: "建议提供浏览器与系统、停点序号、按键顺序，或一份最短的自拟计时数组。"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 预期结果
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 实际结果
+      description: 可附脱敏后的错误摘要或最小示例。
+    validations:
+      required: true
